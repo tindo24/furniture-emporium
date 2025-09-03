@@ -1,0 +1,32 @@
+h1 {
+  color: blueviolet;
+}
+.top-section {
+  background-color: gainsboro;
+}
+
+.white-background {
+  background-color: white;
+  padding: 40px;
+  margin-right: 200px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+}
+.add-color {
+  color: rgb(6, 96, 66);
+  font-size: 40px;
+}
+.button-cart {
+  color: white;
+  width: 200px;
+  border-radius: 10px;
+  background-color: rgb(6, 96, 66);
+}
+
+.button-cart:hover {
+  background-color: bisque;
+}
+.main-price {
+  color: gainsboro;
+  font-size: 20px;
+}
